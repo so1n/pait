@@ -27,4 +27,4 @@ ujson==5.10.0 ; sys_platform != "win32" and implementation_name == "cpython" and
 uvicorn==0.13.4 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 uvloop==0.19.0 ; sys_platform != "win32" and implementation_name == "cpython" and python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 websockets==8.1 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
-werkzeug==2.0.0 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
+werkzeug==3.1.9 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
