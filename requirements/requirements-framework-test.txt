@@ -23,7 +23,7 @@ sqlparse==0.5.5 ; python_full_version >= "3.8.1" and python_full_version < "4.0.
 starlette==0.14.1 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 tornado==6.1 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 typing-extensions==4.12.2 ; python_full_version >= "3.8.1" and python_version < "3.11"
-ujson==5.10.0 ; sys_platform != "win32" and implementation_name == "cpython" and python_full_version >= "3.8.1" and python_full_version < "4.0.0"
+ujson==5.13.0 ; sys_platform != "win32" and implementation_name == "cpython" and python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 uvicorn==0.13.4 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 uvloop==0.19.0 ; sys_platform != "win32" and implementation_name == "cpython" and python_full_version >= "3.8.1" and python_full_version < "4.0.0"
 websockets==8.1 ; python_full_version >= "3.8.1" and python_full_version < "4.0.0"
